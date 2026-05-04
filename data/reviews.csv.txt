@@ -1,0 +1,7 @@
+review,sentiment
+"I love this movie",positive
+"This is terrible",negative
+"Amazing experience",positive
+"Worst film ever",negative
+"Very boring",negative
+"Absolutely fantastic",positive
